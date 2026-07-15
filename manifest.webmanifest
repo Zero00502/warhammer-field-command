@@ -1,0 +1,10 @@
+{
+  "name": "Take & Hold // Field Command",
+  "short_name": "Field Command",
+  "start_url": "./#home",
+  "display": "standalone",
+  "background_color": "#08090d",
+  "theme_color": "#08090d",
+  "description": "A Take & Hold mission companion for tabletop play.",
+  "icons": []
+}
