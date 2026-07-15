@@ -1,4 +1,36 @@
 window.FIELD_DATA = {
+  dispositions: [
+    {
+      id:"take-and-hold", name:"Take & Hold", icon:"⬡", color:"gold",
+      doctrine:"Claim ground, build reliable objective income, and preserve enough OC for the late game.",
+      build:["Durable high-OC holders","A cheap home unit or sticky objectives","Fast contesting and late-game pieces"],
+      matchups:{"take-and-hold":"Battlefield Dominance","purge":"Immovable Object","disruption":"Determined Acquisition","recon":"Purge and Secure","assets":"Inescapable Dominion"}
+    },
+    {
+      id:"purge", name:"Purge the Foe", icon:"✣", color:"red",
+      doctrine:"Destroy efficiently, control the tempo of trades, and turn kills into board dominance.",
+      build:["Reliable damage into several target profiles","Units that kill without exposing your key pieces","Enough OC to convert cleared ground into points"],
+      matchups:{"take-and-hold":"Unstoppable Force","purge":"Meatgrinder","disruption":"Punishment","recon":"Consecrate","assets":"Destroyer’s Wrath"}
+    },
+    {
+      id:"recon", name:"Reconnaissance", icon:"⌖", color:"violet",
+      doctrine:"Spread intelligently, gather information, and keep mobile units alive long enough to complete the route.",
+      build:["Several independent mobile units","Reserve, scout, infiltrate, or redeploy access","Cheap action pieces plus ranged cover"],
+      matchups:{"take-and-hold":"Reconnaissance Sweep","purge":"Triangulation","disruption":"Surveil the Foe","recon":"Gather Intel","assets":"Search and Scour"}
+    },
+    {
+      id:"assets", name:"Priority Assets", icon:"◆", color:"green",
+      doctrine:"Identify the valuable points, complete the operation, and recover assets without bleeding resources.",
+      build:["Redundant action-capable units","Durable units that can stand in exposed terrain","Transports or movement tools for extraction routes"],
+      matchups:{"take-and-hold":"Secure Asset","purge":"Vital Link","disruption":"Extract Relic","recon":"Vanguard Operation","assets":"Sabotage"}
+    },
+    {
+      id:"disruption", name:"Disruption", icon:"⚡", color:"cyan",
+      doctrine:"Break the enemy plan with actions, traps, denial, and pressure in the places they must use.",
+      build:["Disposable action units","Forward deployment and movement tricks","Reactive damage, denial, or screening tools"],
+      matchups:{"take-and-hold":"Death Trap","purge":"Delaying Action","disruption":"Outmanoeuvre","recon":"Smoke and Mirrors","assets":"Locate and Deny"}
+    }
+  ],
   mission: {
     id: "take-and-hold",
     name: "Take & Hold",
